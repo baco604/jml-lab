@@ -1,7 +1,4 @@
-"""JOINER: everyone active in HR gets an account and their department's group.
 
-Most of this is written for you. Fill in the two TODO lines, click Save, then Run.
-"""
 from jml_common import hr_employees, ak_users, ak_create_user, ak_add_to_group, ak_set_active, dept_group
 
 accounts = ak_users()
