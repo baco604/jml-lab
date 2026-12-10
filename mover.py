@@ -1,9 +1,4 @@
-"""MOVER: when someone changes department, give the new group AND take the old one away.
 
-This script already GIVES the new group. Run it after a transfer and look at the
-person's groups in the HR vs Identity tab. Then fix TODO 3 so it also TAKES the
-old group away.
-"""
 from jml_common import hr_employees, ak_users, ak_add_to_group, ak_remove_from_group, dept_group, user_groups
 
 accounts = ak_users()
