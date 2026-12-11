@@ -2,7 +2,7 @@
 
 Downloaded 2026-12-11 18:29
 
-> **How to read this file.** Each ticket shows the request, the reply I actually sent, and the lab's automated checks, exactly as exported. The checks confirm the system ended up in the right state; they don't grade the reply. So afterwards I added a **Looking back** section to each ticket: what I got right, what I'd do differently, and what I took from it. The original replies are left unedited, typos included.
+> **How to read this file.** Each ticket shows the request, the reply I actually sent, and the lab's automated checks, exactly as exported. The checks confirm the system ended up in the right state; they don't grade the reply. So afterwards I added a **Looking back** section to each ticket: what I got right, what I'd do differently, and what I took from it.
 
 ## Module 1: your ticket queue
 
