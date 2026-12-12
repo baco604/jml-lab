@@ -57,7 +57,7 @@ After the fix, USER6 kept only `dept-x-men`. A second run changed nothing.
 |---|---|---|
 | New hires without an account | 10 | 0 |
 | Transferred users with leftover groups | 1 (after the transfer) | 0 |
-| Terminated users still active | 2 (Martin Li, Jessica Jones) | 0 |
+| Terminated users still active | 2 (USER5, USER6) | 0 |
 | **HR vs Identity findings** | **11 rows with problems** | **11 rows, 0 findings** |
 
 ## Run order
