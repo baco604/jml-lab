@@ -27,7 +27,7 @@ All three scripts are **idempotent**: they only change what's out of sync. If yo
 Before I changed anything, I compared HR against identity. There were 11 employees and two kinds of problems:
 
 - **10 new hires with no account.** They couldn't work on day one.
-- **1 terminated user who could still log in.** Martin Li was terminated in HR on 2026-09-01, but his Authentik account was still active and still in `dept-defenders`.
+- **1 terminated user who could still log in.** USER5 was terminated in HR on 2026-09-01, but his Authentik account was still active and still in `dept-defenders`.
 
 That second finding was the most dangerous row on the screen. A person who no longer works here still had working credentials and department access, and nothing in HR would ever take them away. That's exactly the kind of account behind insider incidents and failed audits.
 
