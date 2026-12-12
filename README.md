@@ -39,7 +39,7 @@ The mover was the hardest part. The code wasn't the hard part. The problem behin
 
 ## The bug I fixed: access creep
 
-When an employee (Kate Bishop) moved from Avengers to X-Men in HR, the original mover script gave her `dept-x-men` but never took away `dept-avengers`. Nothing broke. She could do her new job, but she could still do her old one too. Repeat that for every transfer over a few years and you get users who hold access from every team they've ever been on. That's **access creep**, and it violates least privilege.
+When an employee (USER6) moved from Avengers to X-Men in HR, the original mover script gave her `dept-x-men` but never took away `dept-avengers`. Nothing broke. She could do her new job, but she could still do her old one too. Repeat that for every transfer over a few years and you get users who hold access from every team they've ever been on. That's **access creep**, and it violates least privilege.
 
 My fix (TODO 3) loops over the user's current groups and removes any group that isn't the one HR says they should have:
 
@@ -49,7 +49,7 @@ for group in has_now:
         ak_remove_from_group(user, group)
 ```
 
-After the fix, Kate kept only `dept-x-men`. A second run changed nothing.
+After the fix, USER6 kept only `dept-x-men`. A second run changed nothing.
 
 ## The result
 
